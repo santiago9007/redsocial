@@ -1,0 +1,61 @@
+/* App Global Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Open Sans", sans-serif;
+}
+
+html, body, h1, h2, h3, h4, h5 {
+  font-family: "Open Sans", sans-serif;
+}
+
+/* Main Layout */
+.w3-row {
+  display: flex;
+  margin-left: -8px;
+  margin-right: -8px;
+}
+
+.w3-col {
+  flex: 1 1 auto;
+  padding: 8px;
+}
+
+/* Container for main content */
+.w3-container {
+  padding: 0.01em 16px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+  .w3-col.m7 {
+    width: 100%;
+  }
+  
+  .w3-col.m3 {
+    width: 100%;
+  }
+  
+  .w3-col.m2 {
+    width: 100%;
+  }
+}
+
+/* Post and Card Styles */
+.w3-card {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin: 0;
+}
+
+.w3-round {
+  border-radius: 4px;
+}
+
+/* General Spacing */
+br {
+  display: block;
+  margin: 8px 0;
+}
+
+/* No additional CSS needed - w3.css handles all styling */
+
